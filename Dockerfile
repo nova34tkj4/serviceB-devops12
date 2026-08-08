@@ -1,5 +1,5 @@
 #add developer1
-FROM golang:1.21
+FROM golang:1.22
 
 WORKDIR /app
 
