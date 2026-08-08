@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return {"message": "Hello from Flask on port 4000!"}
+    return {"message": "Hello selamat hari sabtu"}
 
 if __name__ == '__main__':
     # Set the port to 4000 here
