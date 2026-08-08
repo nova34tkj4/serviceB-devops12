@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    image: ${DOCKERHUB_IMAGE:-serviceb-devops12:latest}
+    ports:
+      - "4000:4000"
