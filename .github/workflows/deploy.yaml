@@ -3,7 +3,7 @@ name: Build, Push, Deploy
 on:
   push:
     branches:
-      - master
+      - main
 
 env:
   IMAGE_NAME: ${{ secrets.DOCKERHUB_USERNAME }}/serviceb-devops12
